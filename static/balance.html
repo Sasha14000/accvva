@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<head> <title>Breazy</title>
+<link rel="icon" type="image/png" href="tablogo.png">
+    <style>
+      body {
+        position: relative;
+        background-color: rgb(235, 235, 195);
+        height: 100vh;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        box-shadow: 0 2px 45px 1px inset rgb(218, 218, 143);
+      }
+        .bl {
+          box-sizing: border-box;
+          display: flex;
+          position: relative;
+          flex-direction: column;
+          border: 3px solid rgb(2, 116, 78);
+          margin-top: 5%;
+          height: 80%;
+          width: 70%;
+          padding: 40px 10px 10px 40px;
+        
+      }
+
+      .logo {
+        position: absolute;
+        left: 220px;
+        top: -75px;
+        width: 100px;
+      }
+
+      .logoright {
+        position: absolute;
+        right: -77px;
+        top: 180px;
+        width: 75px;
+      }
+
+      .logoleft{
+        position: absolute;
+        left: -77px;
+        top: 320px;
+        width: 75px;
+      }
+
+      .sun{
+        top: 0;
+        left: 0;
+        position: absolute;
+        width: 600px;
+        height: 600px;
+        background-color: rgb(251, 207, 77);
+        margin-left: -400px;
+        margin-top: -400px;
+        border-radius: 50%;
+        z-index: 4;
+        transition: all 0.3s;
+      }
+
+      .sun:hover{
+        width: 900px;
+        height: 900px;
+      }
+
+      .sun:hover .stripes{
+        opacity: 0;
+      }
+
+      .stripes{
+        position: absolute;
+        top: 395px;
+        left: 395px;
+        height: 125px;
+        width: auto;
+        z-index: 5;
+        opacity: 65%;
+        transition: all 0.3s;
+      }
+
+      .home {
+        position: absolute;
+        font-size: xx-large;
+        text-decoration: none;
+        color: rgb(2, 116, 78);
+        top: 495px;
+        left: 520px;
+        opacity: 0;
+        pointer-events: none;
+        transition: all 0.3s;
+      }
+
+      .sun:hover .home{
+        pointer-events: all;
+        opacity: 100%;
+      }
+
+      .profil {
+        position: absolute;
+        font-size: xx-large;
+        text-decoration: none;
+        color:rgb(2, 116, 78);
+        top: 600px;
+        left: 520px;
+        opacity: 0;
+        pointer-events: none;
+        transition: all 0.3s;
+      }
+
+      .sun:hover .profil{
+        pointer-events: all;
+        opacity: 100%;
+      }
+    </style>
+</head>
+<body>
+    <div class = "sun">
+      <img class="stripes" src="Adidas-Stripes-PNG-Image.png" > <button></button>
+      <a href="index.html" class="home">Home</a>
+      <a href="profil.html" class="profil">Profile</a>
+    </div>  
+    <div class="bl">
+      <div style="display: flex; flex:3; justify-content: center; padding-right: 40px;">
+        <img style="height: 390px; object-fit: contain; width: auto; border-radius: 30px;" src="cardr.png">
+      </div>
+      <div style="flex: 1; display: flex; gap: 40px;">
+        <div style="flex: 1; justify-content: center;">
+          <p style="max-width: 500px; font-size: large; margin-top: 50px">You have rescued <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">17</span> vehicles this month. That is more than <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger">74,5%</span> of users. Good job!</p>
+        </div>
+        <div style="flex: 1.4; align-items: center;"> 
+          <p style="max-width: 550px; font-size: large;"> <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">100 points</span> free <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">500 points</span>: free bus ride up to <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">2</span> km on e-bike/cargo/scooter!</p>
+          <p style="max-width: 550px; font-size: large;"> <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">500 points</span>: free bus ride up to <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">10</span> km!</p>
+          <p style="max-width: 550px; font-size: large;"> <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">800 points</span>: free trainride up to <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">500 points</span>: free bus ride up to <span style="color: rgb(2, 116, 78); font-weight: bold ; font-size: larger; ">50</span> km!</p>      
+        </div>
+      </div>
+      <img class="logo" src="logo.png" alt="scree">
+      <img class= "logoright" src="logoright.png" alt="">
+      <img class="logoleft" src="logoleft.png" alt="">
+  </div>
+</body>
